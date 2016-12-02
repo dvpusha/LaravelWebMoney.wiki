@@ -34,3 +34,5 @@ else
     // Failed. Description of the error in the $result variable
 }
 ```
+
+## Key.kwm to bin2hex()
