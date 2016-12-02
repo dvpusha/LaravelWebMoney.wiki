@@ -35,7 +35,7 @@ else
 }
 ```
 
-## Key.kwm to bin2hex()
+## Key.kwm to hex
 ```php
 $file_path = '/full/path/to/key.kwm';
 $handle = fopen($file_path, "r");
